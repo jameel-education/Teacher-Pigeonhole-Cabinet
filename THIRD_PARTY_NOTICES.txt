@@ -1,0 +1,62 @@
+TEACHER PIGEONHOLE CABINET 1.0.0
+JameelEdu | Designed for Teachers, by a Teacher.
+Third-party acknowledgements — release candidate acknowledgements.
+
+JameelEdu provides this educational application free of charge. We acknowledge
+all upstream contributors and respect the applicable redistribution conditions.
+The application source uses the following components. Final bundled dependency
+and native library notices must be checked against the Windows build inventory.
+
+Python 3.12.10
+Python Software Foundation and contributors — PSF licence and included notices.
+https://www.python.org/psf/license/
+https://www.python.org/downloads/source/
+
+Qt / PySide6 / Shiboken6 6.8.3
+The Qt Company and contributors. Open-source distribution is intended under
+LGPL-3.0 for eligible modules; confirm the terms of every bundled module.
+https://pypi.org/project/PySide6/6.8.3/
+https://doc.qt.io/qt-6.8/licensing.html
+https://doc.qt.io/qtforpython-6.8/licenses.html
+https://download.qt.io/archive/qt/6.8/6.8.3/
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.8.3-src/
+https://www.qt.io/development/open-source-lgpl-obligations
+The release must supply applicable GPL/LGPL texts, required component notices,
+and compliant access to exact corresponding source and build information.
+Users' applicable rights to modify, replace and debug LGPL libraries must not
+be restricted. Confirm this for each distribution channel, including MSIX.
+
+openpyxl 3.1.5 — openpyxl contributors
+https://pypi.org/project/openpyxl/3.1.5/
+et_xmlfile 2.0.0 — et_xmlfile contributors
+https://pypi.org/project/et-xmlfile/2.0.0/
+keyring 25.7.0 — keyring contributors
+https://pypi.org/project/keyring/25.7.0/
+Preserve applicable original copyright and licence notices for these packages
+and their bundled dependencies.
+
+PyInstaller 6.22.3 — PyInstaller contributors
+Build tool; its bootloader/runtime is part of the frozen application.
+https://pyinstaller.org/en/stable/license.html
+https://github.com/pyinstaller/pyinstaller
+
+Additional bundled components (Windows build inventory):
+jaraco.classes 3.4.0; jaraco.context 6.1.2; jaraco.functools 4.6.0;
+more-itertools 11.2.1; packaging 26.4; pywin32-ctypes 0.2.3;
+setuptools 84.2.1 and its embedded vendor libraries. Original notices are
+collected in Third_Party_Licences. See the included original terms.
+
+OpenSSL 3.0.16 (build environment version) — Apache 2.0.
+https://github.com/openssl/openssl/tree/openssl-3.0.16
+Python's Windows licence also includes libffi and Microsoft redistribution terms.
+Qt includes third-party code, including the Mesa software renderer (opengl32sw.dll).
+https://doc.qt.io/qt-6.8/licenses-used-in-qt.html
+
+Qt library rights: Nothing in the application's own terms is intended to
+restrict rights granted by applicable LGPL terms, including modification,
+replacement and reverse engineering for debugging such modifications.
+
+Source access: upstream source locations are listed above. The application
+source, build instructions and corresponding-source arrangements must be
+made available through the actual release location before public distribution.
+This notice does not by itself establish compliance.
