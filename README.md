@@ -75,9 +75,11 @@ A built-in Help guide provides instructions for configuring and using the applic
 
 Copyright © 2026 Mohamed Jameel — JameelEdu.
 
-The application is provided free of charge. Publication of its source code does not grant unrestricted rights to modify, redistribute or commercially distribute the author's original code.
+All rights reserved.
 
-Third-party components remain subject to their respective licences. Their licence documents and acknowledgements are provided in the `Third_Party_Licences` folder and `THIRD_PARTY_NOTICES.txt`.
+This application is provided free of charge for use. Modification, redistribution, commercial resale or rebranding of the author's original software requires prior written permission, except where otherwise permitted by applicable law or existing licence rights.
+
+Third-party components remain subject to their respective licences.
 
 ## Developer
 
